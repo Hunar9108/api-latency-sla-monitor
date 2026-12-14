@@ -1,0 +1,6 @@
+*.exe
+*.dSYM
+alerts
+test_alerts
+mutant*.cpp
+mutant_test
